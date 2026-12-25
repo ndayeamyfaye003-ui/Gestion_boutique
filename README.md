@@ -5,4 +5,4 @@ Membres : Amy Faye, Aida Lo, Mame Diara Dioup, Amy Thiam, Sarakh Ka, Mame Diara 
 
 Lancer les tests : pip install pytest puis python -m pytest
 
-Version : en cours
+Version : 1.0
